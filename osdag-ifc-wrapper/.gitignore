@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Conda
+*.conda
+*.tar.bz2
+
+# Temporary/scratch
+*.tmp
+*.bak
+*.log
+
+# OCC output (large binary files)
+*.brep
+*.stp
+*.step
+*.igs
+*.iges
+*.stl
+
+# Do NOT ignore .ifc sample outputs — they are deliverables
+# sample_output/*.ifc is tracked
